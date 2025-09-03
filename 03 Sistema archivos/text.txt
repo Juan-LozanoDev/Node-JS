@@ -1,0 +1,5 @@
+Este es
+un texto modificado
+que debe aparecer
+en el text.txt
+Esta es una nueva linea 
